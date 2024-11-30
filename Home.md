@@ -295,13 +295,11 @@ Página Web ZloTrackband: O sistema principal que contém as informações sobre
 ```
 ## Diagrama de Componentes (Components Diagram)
 
-### Componentes do Front-End (React.js):
+### Componentes Principais do Front-End (React.js):
 
-* HomePage: Exibe informações sobre o grupo Zlo e as pulseiras.
-* PurchasePage: Página onde o usuário preenche seus dados pessoais para a compra.
-* EmailConfirmation: Componente para exibir um QR Code e instruções para o usuário escanear.
-* ProductCard: Exibe informações da pulseira e permite ao usuário clicar para comprar.
-* NavigationBar: Navegação entre as páginas principais.
+* Home: Exibe informações sobre o grupo Zlo e as pulseiras.
+* BuyBracelet: Página onde o usuário preenche seus dados pessoais para a compra.
+* Cards: Exibe informações da pulseira e permite ao usuário clicar para comprar.
 
 ### Diagrama:
 
