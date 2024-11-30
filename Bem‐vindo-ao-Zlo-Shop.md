@@ -1,1 +1,0 @@
-O Zlo Shop é uma página focada em simular a compra da pulseira pelo usuário. Nele você encontra informações sobre o grupo Zlo e acessa o fluxo inicial de compra e configuração da pulseira ZloTrackband.
