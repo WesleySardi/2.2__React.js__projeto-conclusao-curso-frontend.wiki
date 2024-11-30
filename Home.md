@@ -236,4 +236,62 @@ pagina-vendas-zlotrackband/
 **Pós-condições**:
 - O usuário é informado sobre o sucesso ou falha de suas ações.
 
----
+# Modelo C4
+
+## Diagrama de Contexto (Context Diagram)
+
+### Atores Externos:
+
+1. Usuário Final: Visitante da página, pode navegar para aprender sobre o produto, comprar pulseiras e baixar o aplicativo.
+2. Serviço de E-mail: Envia a confirmação da compra e o QR Code.
+3. Serviço de Aplicativo: Fornece o link para download do aplicativo ZloTrackband.
+
+### Sistema:
+
+Página Web ZloTrackband: O sistema principal que contém as informações sobre o grupo Zlo, as pulseiras e um fluxo de compra.
+
+### Diagrama:
+
+```bash
++------------------+       +----------------------------+       +------------------+
+| Usuário Final    | <---> |   Página Web ZloTrackband  | <---> |   Serviço de E-mail |
++------------------+       +----------------------------+       +------------------+
+                            |    ↓    ↑                 |
+                            |   Navegação               |
+                            |   Compra, Dados Pessoais  |
+                            |   Exibição do QR Code     |
+                            +---------------------------+     
+                                          |
+                                          v
+                             +---------------------------+
+                             |  Serviço de Aplicativo    |
+                             +---------------------------+
+
+```
+## Diagrama de Containers (Containers Diagram)
+
+### Containers:
+
+* Front-End Web (React.js): A interface do usuário construída com React.js. Esse container é responsável pela renderização das páginas, navegação, exibição de dados e interação com o usuário.
+
+* Back-End (API RESTful - Opcional): Uma API que pode gerenciar o processo de compra, armazenamento de dados do usuário e confirmação da compra (não necessariamente implementado no modelo atual).
+
+* Serviço de E-mail: Envia os e-mails de confirmação e o QR Code para os usuários após a compra.
+
+### Diagrama:
+
+```bash
++---------------------------+
+|      Usuário Final         |
++---------------------------+
+         |
+         v
++---------------------------+
+| Front-End Web (React.js)  |   <--- Interage com
+| - Página inicial          |         |
+| - Seção de compras        |         v
+| - Formulário de compra    |      +-------------------------+
+| - Exibição de QR Code     |      |  Serviço de E-mail       |
++---------------------------+      +-------------------------+
+
+```
