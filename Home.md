@@ -12,28 +12,6 @@ Este projeto é uma página institucional de vendas da **ZloTrackband**, uma pul
 - **Download do Aplicativo:** Permite aos usuários baixar o aplicativo de gestão de dependentes.
  
 
-### 6. Baixar o Aplicativo
-
-Após escanear o QR Code, você será direcionado para a página de download do aplicativo. Baixe o aplicativo no seu dispositivo e comece a usá-lo para gerenciar dependentes.
-
----
-
-## Estrutura de Pastas
-
-Aqui está a estrutura de pastas do projeto:
-
-```
-pagina-vendas-zlotrackband/
-├── public/
-│   ├── index.html
-├── src/
-│   ├── components/        # Componentes React
-│   ├── pages/             # Páginas da aplicação
-│   ├── App.js             # Componente principal
-│   ├── index.js           # Ponto de entrada do React
-├── package.json
-└── README.md
-```
 
 # Casos de Uso para a Página de Vendas ZloTrackband
 
