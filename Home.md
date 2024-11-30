@@ -273,9 +273,7 @@ Página Web ZloTrackband: O sistema principal que contém as informações sobre
 ### Containers:
 
 * Front-End Web (React.js): A interface do usuário construída com React.js. Esse container é responsável pela renderização das páginas, navegação, exibição de dados e interação com o usuário.
-
 * Back-End (API RESTful - Opcional): Uma API que pode gerenciar o processo de compra, armazenamento de dados do usuário e confirmação da compra (não necessariamente implementado no modelo atual).
-
 * Serviço de E-mail: Envia os e-mails de confirmação e o QR Code para os usuários após a compra.
 
 ### Diagrama:
@@ -293,5 +291,47 @@ Página Web ZloTrackband: O sistema principal que contém as informações sobre
 | - Formulário de compra    |      +-------------------------+
 | - Exibição de QR Code     |      |  Serviço de E-mail       |
 +---------------------------+      +-------------------------+
+
+```
+## Diagrama de Componentes (Components Diagram)
+
+### Componentes do Front-End (React.js):
+
+* HomePage: Exibe informações sobre o grupo Zlo e as pulseiras.
+* PurchasePage: Página onde o usuário preenche seus dados pessoais para a compra.
+* EmailConfirmation: Componente para exibir um QR Code e instruções para o usuário escanear.
+* ProductCard: Exibe informações da pulseira e permite ao usuário clicar para comprar.
+* NavigationBar: Navegação entre as páginas principais.
+
+### Diagrama:
+
+```bash
++--------------------------------+
+|            Home               |
+| - Exibe informações sobre Zlo |
+| - Exibe o produto (pulseira)  |
++--------------------------------+
+            |
+            v
++----------------------------------+
+|      ProductCard                 |
+| - Exibe detalhes da pulseira    |
+| - Link para formulário de compra|
++----------------------------------+
+            |
+            v
++----------------------------------+
+|      PurchasePage                |
+| - Formulário para dados pessoais|
+| - Envia dados para o back-end   |
++----------------------------------+
+            |
+            v
++----------------------------------+
+|     EmailConfirmation            |
+| - Exibe o QR Code               |
+| - Link para download do app     |
++----------------------------------+
+
 
 ```
