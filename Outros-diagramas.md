@@ -47,6 +47,12 @@ Mostra o caminho que os dados percorrem entre os componentes do sistema:
 +------------------+       +----------------------+
 | Banco de Dados   |       | Serviço de E-mail    |
 +------------------+       +----------------------+
+          |
+          v 
++------------------+
+|   Bucket da AWS  |
+| com o aplicativo |
++------------------+
 ```
 
 # 3. Diagrama de Fluxo de Requisição
