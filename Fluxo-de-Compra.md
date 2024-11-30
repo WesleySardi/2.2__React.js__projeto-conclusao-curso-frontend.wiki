@@ -19,3 +19,7 @@ Após o preenchimento e envio dos dados, você receberá um e-mail com a confirm
 ### 5. Escanear o QR Code
 
 No e-mail que você recebeu, haverá um **QR Code**. Escaneie esse código com seu celular para ser redirecionado ao link de download do **aplicativo ZloTrackband**.
+
+### 6. Baixar o Aplicativo
+
+Após escanear o QR Code, você será direcionado para a página de download do aplicativo. Baixe o aplicativo no seu dispositivo e comece a usá-lo para gerenciar dependentes.
