@@ -314,24 +314,16 @@ Página Web ZloTrackband: O sistema principal que contém as informações sobre
             |
             v
 +----------------------------------+
-|      ProductCard                 |
+|            Cards                |
 | - Exibe detalhes da pulseira    |
 | - Link para formulário de compra|
 +----------------------------------+
             |
             v
 +----------------------------------+
-|      PurchasePage                |
-| - Formulário para dados pessoais|
-| - Envia dados para o back-end   |
+|       BuyBracelet                |
+| - Formulário para dados pessoais |
+| - Envia email para o back-end    |
+| - Faz download do aplicativo     |
 +----------------------------------+
-            |
-            v
-+----------------------------------+
-|     EmailConfirmation            |
-| - Exibe o QR Code               |
-| - Link para download do app     |
-+----------------------------------+
-
-
 ```
