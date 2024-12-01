@@ -4,7 +4,7 @@ A página é responsável por gerenciar toda a lógica de compra da pulseira, pr
 
 ## Estrutura da Wiki
 
-1. [Zlo Shop](1.-Zlo-Shop)
+1. [Visão Geral](1.-Visão-Geral)
 2. [Iniciar a instalação](2.-Iniciar-a-instalação)
 4. [Casos de Uso para a Página de Vendas](3.-Casos-de-Uso-para-a-Página-de-Vendas-ZloTrackband)
 5. [Estrutura de Pastas](4.-Estrutura-de-Pastas)
