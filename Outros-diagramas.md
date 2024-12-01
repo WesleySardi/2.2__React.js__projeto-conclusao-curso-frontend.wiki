@@ -1,137 +1,15 @@
-## 1. Diagrama de Fluxo de Navegação do Usuário
+## 1. Diagramas do Sistema
 
-Mostra as interações do usuário com as diferentes páginas e componentes da aplicação:
+# Diagrama de arquitetura da aplicação:
 
-```bash
-+------------------+
-|   Página Home    |
-+------------------+
-          |
-          v
-+------------------+       +---------------------+        +-----------------------+        +------------------+
-| Página de Compra | <---> | Formulário de Dados | <--->  | Confirmação de Compra |  <---> |   Envio do QR    |
-+------------------+       +---------------------+        +-----------------------+        +------------------+
-                                                                                                    |
-                                                                                                    |
-                                                                                                    v
-                                                                                           +------------------+
-                                                                                           |  Exibição do QR  |
-                                                                                           +------------------+
-                                                                                                    |
-                                                                                                    v
-                                                                                      +-----------------------------+
-                                                                                      | Direcionamento para a página|
-                                                                                      +-----------------------------+
-                                                                                                    |
-                                                                                                    v
-                                                                                      +-----------------------------+
-                                                                                      |    Download do aplicativo   |
-                                                                                      +-----------------------------+
-```
+![image](https://github.com/user-attachments/assets/5bf55fec-09cf-4a41-9cc7-f0f99b1dc633)
 
-# 2. Diagrama de Fluxo de Dados
+# Diagrama de contexto da aplicação
 
-Mostra o caminho que os dados percorrem entre os componentes do sistema:
+![image](https://github.com/user-attachments/assets/cf04708c-89c1-43c2-a8de-dd913cf06861)
 
-```bash
-+------------------+
-|  Usuário Final   |
-+------------------+
-          |
-          v
-+------------------+       +----------------------+
-|   Front-End      | <---> |   Back-End API       |
-+------------------+       +----------------------+
-          |                        |
-          v                        v
-+------------------+       +----------------------+
-| Banco de Dados   |       | Serviço de E-mail    |
-+------------------+       +----------------------+
-          |
-          v 
-+------------------+
-|   Bucket da AWS  |
-| com o aplicativo |
-+------------------+
-```
+# Diagrama de Componentes
 
-# 3. Diagrama de Fluxo de Requisição
+![image](https://github.com/user-attachments/assets/ec3be8a4-b060-4bd0-9d0d-09852380397b)
 
-Mostra como uma requisição HTTP é processada:
-
-```bash
-+------------------+
-|  Navegador Web   |
-+------------------+
-          |
-          v
-+------------------+       +----------------------+
-|   Front-End      | --->  |  Back-End Controller |
-+------------------+       +----------------------+
-                                 |
-                                 v
-                       +----------------------+
-                       |   Serviço de Dados   |
-                       +----------------------+
-                                 |
-                                 v
-                       +----------------------+
-                       | Banco de Dados       |
-                       +----------------------+
-
-```
-
-# 4. Diagrama de Comunicação
-
-Mostra como os sistemas se comunicam:
-
-```base
-+------------------+
-|  Usuário Final   |
-+------------------+
-          |
-          v
-+------------------+       +------------------------+
-| Página Web       | <---> | Serviço de Autenticação|
-+------------------+       +------------------------+
-          |
-          v
-+-----------------------+
-| Serviço de Aplicativo |
-+-----------------------+
-          |
-          v
-+----------------------+
-| Banco de Dados       |
-+----------------------+
-```
-
-# 5. Diagrama de Decisões do Usuário
-Mostra as etapas de decisão de um usuário no fluxo:
-
-```bash
-+------------------+
-| Acessar Página   |
-+------------------+
-          |
-          v
-+---------------------------+
-| Escolher a Pulseira       |
-+---------------------------+
-          |
-          v
-+---------------------------+
-| Preencher Formulário      |
-+---------------------------+
-          |
-          v
-+---------------------------+
-| Receber Confirmação       |
-+---------------------------+
-          |
-          v
-+---------------------------+
-| Baixar o Aplicativo       |
-+---------------------------+
-
-```
+# Fluxo de navegação do usuário
