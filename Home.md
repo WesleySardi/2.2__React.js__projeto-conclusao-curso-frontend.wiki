@@ -12,5 +12,5 @@ A página é responsável por gerenciar toda a lógica de compra da pulseira, pr
 6. [Fluxo de Compra](6.-Fluxo-de-Compra)
 7. [Modelagem C4](7.-Modelo-C4)
 8. [Tecnologias Utilizadas](8.-Tecnologias-Utilizadas)
-9. [Outros Diagramas](Outros-Diagramas)
+9. [Relatório de Qualidade](9.-Relatório-de-Qualidade)
 10. [Outros Diagramas](Outros-Diagramas)
