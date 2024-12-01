@@ -2,7 +2,7 @@
 
 # Diagrama de arquitetura da aplicação:
 
-![image](https://github.com/user-attachments/assets/5bf55fec-09cf-4a41-9cc7-f0f99b1dc633)
+![image](https://github.com/user-attachments/assets/87aaeaa5-ce80-4c74-b115-03520070c225)
 
 # Diagrama de contexto da aplicação
 
@@ -14,4 +14,4 @@
 
 # Fluxo de navegação do usuário
 
-![image](https://github.com/user-attachments/assets/ef36598a-ce50-448a-b8e7-ed148aec40e7)
+![image](https://github.com/user-attachments/assets/4cc30013-9a0f-4214-8f95-34323e646580)
