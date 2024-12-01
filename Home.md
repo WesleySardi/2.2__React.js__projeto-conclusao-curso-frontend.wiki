@@ -4,12 +4,12 @@ O **ZloHub - Backend** é a aplicação responsável por gerenciar toda a lógic
 
 ## Estrutura da Wiki
 
-1. [Zlo Shop](./1.-Zlo Shop)
-2. [Iniciar a instalação](./Iniciar a instalação)
-3. [./Instalar as dependências](Instalar as dependências)
-4. [Casos de Uso para a Página de Vendas](./Casos de Uso para a Página de Vendas)
-5. [Estrutura de Pastas](./Estrutura de Pastas)
-6. [Fluxo de Compra](./Fluxo de Compra)
-7. [Modelagem C4](./Modelo C4)
-8. [Tecnologias Utilizadas](./Tecnologias Utilizadas)
-9. [Outros Diagramas](./Outros Diagramas)
+1. [Zlo Shop](1.-Zlo-Shop)
+2. [Iniciar a instalação](2.-Iniciar-a-instalação)
+3. [./Instalar as dependências](3.-Instalar-as-dependências)
+4. [Casos de Uso para a Página de Vendas](4.-Casos-de-Uso-para-a-Página-de-Vendas)
+5. [Estrutura de Pastas](5.-Estrutura-de-Pastas)
+6. [Fluxo de Compra](6.-Fluxo-de-Compra)
+7. [Modelagem C4](7.-Modelo-C4)
+8. [Tecnologias Utilizadas](8.-Tecnologias-Utilizadas)
+9. [Outros Diagramas](9.-Outros-Diagramas)
