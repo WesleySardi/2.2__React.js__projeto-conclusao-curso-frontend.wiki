@@ -13,3 +13,4 @@ A página é responsável por gerenciar toda a lógica de compra da pulseira, pr
 7. [Modelagem C4](7.-Modelo-C4)
 8. [Tecnologias Utilizadas](8.-Tecnologias-Utilizadas)
 9. [Outros Diagramas](Outros-Diagramas)
+10. [Outros Diagramas](Outros-Diagramas)
