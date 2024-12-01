@@ -4,7 +4,7 @@ O **ZloHub - Backend** é a aplicação responsável por gerenciar toda a lógic
 
 ## Estrutura da Wiki
 
-1. [Zlo Shop](./Zlo Shop)
+1. [Zlo Shop](./1.-Zlo Shop)
 2. [Iniciar a instalação](./Iniciar a instalação)
 3. [./Instalar as dependências](Instalar as dependências)
 4. [Casos de Uso para a Página de Vendas](./Casos de Uso para a Página de Vendas)
