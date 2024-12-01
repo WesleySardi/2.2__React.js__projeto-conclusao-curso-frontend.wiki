@@ -12,4 +12,4 @@ O **ZloHub - Backend** é a aplicação responsável por gerenciar toda a lógic
 6. [Fluxo de Compra](6.-Fluxo-de-Compra)
 7. [Modelagem C4](7.-Modelo-C4)
 8. [Tecnologias Utilizadas](8.-Tecnologias-Utilizadas)
-9. [Outros Diagramas](9.-Outros-Diagramas)
+9. [Outros Diagramas](10.-Outros-Diagramas)
