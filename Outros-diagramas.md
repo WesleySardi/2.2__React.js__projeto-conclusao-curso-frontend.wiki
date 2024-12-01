@@ -13,3 +13,5 @@
 ![image](https://github.com/user-attachments/assets/ec3be8a4-b060-4bd0-9d0d-09852380397b)
 
 # Fluxo de navegação do usuário
+
+![image](https://github.com/user-attachments/assets/ef36598a-ce50-448a-b8e7-ed148aec40e7)
