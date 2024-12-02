@@ -13,3 +13,4 @@ A página é responsável por gerenciar toda a lógica de compra da pulseira, pr
 8. [Tecnologias Utilizadas](7.-Tecnologias-Utilizadas)
 9. [Relatório de Qualidade](8.-Relatório-de-Qualidade)
 10. [Diagramas de Sistema](9.-Diagramas-de-Sistema)
+10. [Requisitos funcionais e não funcionais](Requisitos-Funcionais-e-Não-Funcionais)
